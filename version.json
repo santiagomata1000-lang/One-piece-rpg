@@ -1,4 +1,9 @@
 {
-  "version": "14.0",
-  "summary": "La gran era de los piratas: 17 nuevas mecánicas y centro de actualizaciones."
+  "version": "14.1",
+  "summary": "Actualización obligatoria con copias de seguridad y confirmación de riesgo.",
+  "notes": [
+    "Bloqueo de juego desactualizado al detectar una versión nueva.",
+    "Exportación individual de todas las ranuras ocupadas.",
+    "Confirmación antes de seguir sin una copia de seguridad."
+  ]
 }
