@@ -1,1 +1,1 @@
-Sube index.html y version.json juntos a la rama main del mismo repositorio. No subas archivos de partidas personales.
+Sube index.html y version.json juntos a la rama main del mismo repositorio. No subas archivos de partidas personales. El historial se conserva por versión: añade las futuras entradas sin borrar las anteriores.
