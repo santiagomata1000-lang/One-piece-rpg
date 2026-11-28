@@ -1,9 +1,2 @@
-PUBLICAR EL JUEGO EN UNA DIRECCIÓN WEB FIJA
-
-1. Publica index.html y version.json juntos en el mismo directorio de un alojamiento de sitios estáticos HTTPS.
-2. Comparte la dirección de index.html (o la carpeta) con tus amigos.
-3. Para una futura versión, conserva la misma dirección y sustituye ambos archivos. Cambia la constante RELEASE_VERSION y las notas de la nueva versión del juego y el campo version del JSON.
-4. Los jugadores que abran esa dirección recibirán el HTML publicado, y los que tengan la versión anterior abierta podrán comprobar actualizaciones.
-5. Exportar e importar cada partida JSON es la vía de traslado desde los HTML locales. No compartas tus JSON privados. No hay partidas sincronizadas ni servidores de cuentas.
-
-Este paquete no está publicado; necesitas un alojamiento. El comprobador solo consulta version.json en el mismo sitio, no ejecuta código recibido del manifiesto.
+V14.2
+Sube index.html y version.json juntos a la raíz del mismo repositorio de GitHub Pages. No subas archivos de partidas. Conserva tu copia JSON local.
