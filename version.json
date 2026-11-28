@@ -1,9 +1,9 @@
 {
-  "version": "14.2",
-  "summary": "Ranuras independientes y descubrimiento de Logia por intangibilidad.",
+  "version": "14.3",
+  "summary": "Academia pirata: tutorial interactivo y ayudas contextuales.",
   "notes": [
-    "Se elimina la opción de iniciar la tripulación original del Eclipse Negro; las partidas guardadas se conservan.",
-    "Golpear sin haki a una Logia intangible revela su fruta y su elemento, aunque cause 0 de daño.",
-    "Se mantiene el respaldo previo a las actualizaciones obligatorias."
+    "11 lecciones con preguntas y práctica de combate, sin alterar la partida.",
+    "Ayudas ? junto a opciones de exploración, entrenamiento, combate, poderes, equipo y guardado.",
+    "Tutorial opcional y repetible desde el menú; se conserva la compatibilidad con versiones anteriores."
   ]
 }

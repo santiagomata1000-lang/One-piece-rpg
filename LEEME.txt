@@ -1,2 +1,1 @@
-V14.2
-Sube index.html y version.json juntos a la raíz del mismo repositorio de GitHub Pages. No subas archivos de partidas. Conserva tu copia JSON local.
+Sube index.html y version.json juntos a la rama main del mismo repositorio. No subas archivos de partidas personales.
