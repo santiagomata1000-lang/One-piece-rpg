@@ -1,9 +1,9 @@
 {
-  "version": "14.1",
-  "summary": "Actualización obligatoria con copias de seguridad y confirmación de riesgo.",
+  "version": "14.2",
+  "summary": "Ranuras independientes y descubrimiento de Logia por intangibilidad.",
   "notes": [
-    "Bloqueo de juego desactualizado al detectar una versión nueva.",
-    "Exportación individual de todas las ranuras ocupadas.",
-    "Confirmación antes de seguir sin una copia de seguridad."
+    "Se elimina la opción de iniciar la tripulación original del Eclipse Negro; las partidas guardadas se conservan.",
+    "Golpear sin haki a una Logia intangible revela su fruta y su elemento, aunque cause 0 de daño.",
+    "Se mantiene el respaldo previo a las actualizaciones obligatorias."
   ]
 }
