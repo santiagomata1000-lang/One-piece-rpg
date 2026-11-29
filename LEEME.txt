@@ -1,2 +1,11 @@
-V14.8.2 — Entrenamiento continuo
-Sube index.html y version.json a main. Conserva un respaldo de tus partidas.
+ONE PIECE RPG — V15.0: EL CAMINO DE LAS LEYENDAS
+
+Publicación: extraer este ZIP y subir index.html y version.json a la raíz de la rama main del repositorio existente. No subir los JSON de partidas. Exportar respaldos antes de actualizar.
+
+Cambios: seis rutas de maestría, 17 técnicas adicionales de estilos (45 en total), 20 etapas de maestría, dos destinos, colección de espadas, contraataques, y Academia de 23 lecciones.
+
+Compatibilidad: se conserva el esquema de partidas v14 para mantener los campos anteriores; las exportaciones llevan releaseVersion 15.0. No importar una partida de V15 en una versión anterior.
+
+Pruebas: Chromium, ventana móvil 360x800, almacenamiento local simulado. Se verificaron arranque y vistas, rutas y premios con victorias controladas, duelo individual, equipamiento y hojas negras, contraataque, 45 técnicas de estilos, 168 normales de frutas y 49 especiales, tutorial, recomendación al saltar cinco versiones, entrenamiento automático y manual, rotación de minijuegos, enfermería, exploración, interfaces de música y comunidad, descarga e importación reales de JSON y bloqueo de actualización simulado. Sin errores de JavaScript en esos escenarios.
+
+Pendiente: campaña completa, balance de todas las combinaciones y niveles, pruebas físicas de dispositivos, audio persistente y envío real de reseñas, despliegue y salto remoto reales. Las pruebas de maestros se realizan dentro del combate por turnos; las pruebas de fuerza de Puños tienen límite de turnos. No se distribuye audio protegido.

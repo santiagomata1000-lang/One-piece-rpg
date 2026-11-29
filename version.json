@@ -451,13 +451,36 @@
           "Tutorial y ayudas actualizados. XP, sesiones perfectas, dificultad y mínimo de reacción de un segundo se mantienen."
         ]
       ]
+    },
+    {
+      "version": "15.0",
+      "title": "El camino de las leyendas",
+      "notes": [
+        [
+          "Maestrías legendarias",
+          "Seis rutas de estilos sin fruta con desafíos personales, equipo permanente y técnicas nuevas."
+        ],
+        [
+          "Espadas",
+          "Colección, Loguetown y Thriller Bark, Sandai Kitetsu, Wado, Enma, Shusui y Yoru; hasta tres espadas y hojas negras."
+        ],
+        [
+          "Velocidad y combate",
+          "Contraataques tras esquiva que no consumen el siguiente turno y nuevas técnicas consecutivas."
+        ],
+        [
+          "Academia Pirata",
+          "23 lecciones, guía de despertares y combates importantes, progreso de requisitos y recomendación opcional al saltar cinco o más versiones."
+        ]
+      ]
     }
   ],
-  "version": "14.8.2",
-  "summary": "Cinco minijuegos y cambio directo entre sesiones.",
+  "version": "15.0",
+  "summary": "El camino de las leyendas: seis maestrías, espadas, contraataques y Academia ampliada.",
   "notes": [
-    "Cinco minijuegos: Se retira la memoria de flechas del entrenamiento. Se mantienen precisión, reflejos, esquiva, concentración y resistencia.",
-    "Sin pausa entre sesiones: Tres rondas del mismo minijuego y cambio aleatorio directo al siguiente, sin anuncio previo ni pausa extra. Se conserva el breve resultado de cada ronda.",
-    "Academia y ayudas: Tutorial y ayudas actualizados. XP, sesiones perfectas, dificultad y mínimo de reacción de un segundo se mantienen."
+    "Maestrías legendarias: Seis rutas de estilos sin fruta con desafíos personales, equipo permanente y técnicas nuevas.",
+    "Espadas: Colección, Loguetown y Thriller Bark, Sandai Kitetsu, Wado, Enma, Shusui y Yoru; hasta tres espadas y hojas negras.",
+    "Velocidad y combate: Contraataques tras esquiva que no consumen el siguiente turno y nuevas técnicas consecutivas.",
+    "Academia Pirata: 23 lecciones, guía de despertares y combates importantes, progreso de requisitos y recomendación opcional al saltar cinco o más versiones."
   ]
 }
