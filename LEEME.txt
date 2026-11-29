@@ -1,11 +1,11 @@
-ONE PIECE RPG — V15.0: EL CAMINO DE LAS LEYENDAS
+ONE PIECE RPG — V15.1: VOLUNTAD RENOVADA
 
-Publicación: extraer este ZIP y subir index.html y version.json a la raíz de la rama main del repositorio existente. No subir los JSON de partidas. Exportar respaldos antes de actualizar.
+Publicación: extraer el ZIP y subir index.html y version.json a la raíz de main. No subir partidas JSON. Conservar una copia de seguridad.
 
-Cambios: seis rutas de maestría, 17 técnicas adicionales de estilos (45 en total), 20 etapas de maestría, dos destinos, colección de espadas, contraataques, y Academia de 23 lecciones.
+Cambios: probabilidad del haki del conquistador de 1 % a 5 %. Los integrantes con tirada fallida anterior reciben una segunda oportunidad; los que ya tienen el don conservan su XP y haki avanzado. La marca por integrante impide reiniciar la tirada en guardados nuevos, aunque volver a importar una copia antigua restaura el estado anterior, como en cualquier guardado local. Se actualizaron la Academia y las ayudas y el encabezado de versión.
 
-Compatibilidad: se conserva el esquema de partidas v14 para mantener los campos anteriores; las exportaciones llevan releaseVersion 15.0. No importar una partida de V15 en una versión anterior.
+Pruebas de esta revisión: sintaxis JavaScript, Chromium con vista móvil y almacenamiento simulado; migración de V14.4 con estados de genética de prueba, límite de 5 %, fallo definitivo y migración repetida, conservación de conquistador y XP, nueva partida, 23 lecciones, navegación, historial diferencial, descarga e importación de JSON, enfermería, inicio/cancelación de expedición, dos entrenamientos automáticos y un turno de combate con diálogos, presencia de seis rutas y 45 técnicas. Sin errores de JavaScript observados.
 
-Pruebas: Chromium, ventana móvil 360x800, almacenamiento local simulado. Se verificaron arranque y vistas, rutas y premios con victorias controladas, duelo individual, equipamiento y hojas negras, contraataque, 45 técnicas de estilos, 168 normales de frutas y 49 especiales, tutorial, recomendación al saltar cinco versiones, entrenamiento automático y manual, rotación de minijuegos, enfermería, exploración, interfaces de música y comunidad, descarga e importación reales de JSON y bloqueo de actualización simulado. Sin errores de JavaScript en esos escenarios.
+No se repitió la campaña completa ni todos los escenarios de habilidades, música o actualización remota. No se publicó en GitHub desde aquí.
 
-Pendiente: campaña completa, balance de todas las combinaciones y niveles, pruebas físicas de dispositivos, audio persistente y envío real de reseñas, despliegue y salto remoto reales. Las pruebas de maestros se realizan dentro del combate por turnos; las pruebas de fuerza de Puños tienen límite de turnos. No se distribuye audio protegido.
+Revisión final V15.1: confirmación verde de inicio automático, sin aviso pasivo rojo ni indicador amarillo; intento repetido conserva aviso rojo.

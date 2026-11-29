@@ -473,14 +473,36 @@
           "23 lecciones, guía de despertares y combates importantes, progreso de requisitos y recomendación opcional al saltar cinco o más versiones."
         ]
       ]
+    },
+    {
+      "version": "15.1",
+      "title": "Voluntad renovada",
+      "notes": [
+        [
+          "Genética del conquistador",
+          "La probabilidad de revelar el don aumenta de 1 % a 5 %."
+        ],
+        [
+          "Segunda oportunidad",
+          "Los integrantes que fallaron antes de V15.1 pueden revelar su voluntad una vez más. Quienes ya poseen el don conservan sus avances."
+        ],
+        [
+          "Academia y ayudas",
+          "Se explica la nueva probabilidad y la oportunidad única; se conservan las 23 lecciones."
+        ],
+        [
+          "Entrenamiento automático",
+          "Confirmación verde al iniciar correctamente; el aviso rojo por integrante ocupado solo aparece al intentar iniciar otro bloque para ese integrante."
+        ]
+      ]
     }
   ],
-  "version": "15.0",
-  "summary": "El camino de las leyendas: seis maestrías, espadas, contraataques y Academia ampliada.",
+  "version": "15.1",
+  "summary": "Voluntad renovada: genética del conquistador al 5 % y segunda oportunidad para intentos antiguos fallidos. Corrección de avisos de entrenamiento automático.",
   "notes": [
-    "Maestrías legendarias: Seis rutas de estilos sin fruta con desafíos personales, equipo permanente y técnicas nuevas.",
-    "Espadas: Colección, Loguetown y Thriller Bark, Sandai Kitetsu, Wado, Enma, Shusui y Yoru; hasta tres espadas y hojas negras.",
-    "Velocidad y combate: Contraataques tras esquiva que no consumen el siguiente turno y nuevas técnicas consecutivas.",
-    "Academia Pirata: 23 lecciones, guía de despertares y combates importantes, progreso de requisitos y recomendación opcional al saltar cinco o más versiones."
+    "Genética del conquistador: La probabilidad de revelar el don aumenta de 1 % a 5 %.",
+    "Segunda oportunidad: Los integrantes que fallaron antes de V15.1 pueden revelar su voluntad una vez más. Quienes ya poseen el don conservan sus avances.",
+    "Academia y ayudas: Se explica la nueva probabilidad y la oportunidad única; se conservan las 23 lecciones.",
+    "Entrenamiento automático: Confirmación verde al iniciar correctamente; el aviso rojo por integrante ocupado solo aparece al intentar iniciar otro bloque para ese integrante."
   ]
 }
