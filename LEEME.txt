@@ -1,1 +1,7 @@
-Sube index.html y version.json juntos a la rama main del mismo repositorio. No subas archivos de partidas personales. El historial se conserva por versión: añade las futuras entradas sin borrar las anteriores.
+V14.6 — Comunidad Pirata
+Subir index.html y version.json a la rama main del repositorio.
+No modificar ni eliminar las partidas locales.
+Reseñas: comprobar en GitHub Settings > General > Features que Issues esté habilitado. Las reseñas requieren una cuenta y el usuario debe confirmar Submit new issue. Son públicas. El botón Copiar permite compartir por chat.
+No se investigó la pérdida de Nika, por decisión del creador.
+
+Enfermería: el descanso gratis tiene una recarga persistente de 2 minutos reales.
