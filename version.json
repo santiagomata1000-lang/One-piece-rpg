@@ -433,13 +433,31 @@
           "Más tiempo para memorizar las flechas (1,6 a 3,7 segundos) y respuesta sin límite de tiempo; tutorial y ayudas actualizados. Se mantienen XP y entrenamiento automático. Reflejos y esquivas ahora tienen un mínimo de 1.000 ms de reacción por objetivo (antes 500 ms)."
         ]
       ]
+    },
+    {
+      "version": "14.8.2",
+      "title": "Entrenamiento continuo",
+      "notes": [
+        [
+          "Cinco minijuegos",
+          "Se retira la memoria de flechas del entrenamiento. Se mantienen precisión, reflejos, esquiva, concentración y resistencia."
+        ],
+        [
+          "Sin pausa entre sesiones",
+          "Tres rondas del mismo minijuego y cambio aleatorio directo al siguiente, sin anuncio previo ni pausa extra. Se conserva el breve resultado de cada ronda."
+        ],
+        [
+          "Academia y ayudas",
+          "Tutorial y ayudas actualizados. XP, sesiones perfectas, dificultad y mínimo de reacción de un segundo se mantienen."
+        ]
+      ]
     }
   ],
-  "version": "14.8.1",
-  "summary": "Tres rondas del mismo minijuego por sesión, transición entre desafíos y memoria ajustada. Reflejos y esquivas: mínimo de un segundo por objetivo.",
+  "version": "14.8.2",
+  "summary": "Cinco minijuegos y cambio directo entre sesiones.",
   "notes": [
-    "Ritmo de entrenamiento: Tres rondas del mismo minijuego por sesión; la siguiente sesión cambia al azar sin repetir el anterior, incluso al iniciar otro bloque tras completar una sesión.",
-    "Transición entre sesiones: Aviso de un segundo con el nombre del próximo minijuego; puedes detener el entrenamiento sin perder XP.",
-    "Memoria y Academia: Más tiempo para memorizar las flechas (1,6 a 3,7 segundos) y respuesta sin límite de tiempo; tutorial y ayudas actualizados. Se mantienen XP y entrenamiento automático. Reflejos y esquivas ahora tienen un mínimo de 1.000 ms de reacción por objetivo (antes 500 ms)."
+    "Cinco minijuegos: Se retira la memoria de flechas del entrenamiento. Se mantienen precisión, reflejos, esquiva, concentración y resistencia.",
+    "Sin pausa entre sesiones: Tres rondas del mismo minijuego y cambio aleatorio directo al siguiente, sin anuncio previo ni pausa extra. Se conserva el breve resultado de cada ronda.",
+    "Academia y ayudas: Tutorial y ayudas actualizados. XP, sesiones perfectas, dificultad y mínimo de reacción de un segundo se mantienen."
   ]
 }

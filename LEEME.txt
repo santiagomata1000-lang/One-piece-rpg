@@ -1,3 +1,2 @@
-V14.8.1 — Ajustes de entrenamiento
-Sube index.html y version.json a la rama main, reemplazando los anteriores. Conserva un respaldo de tus partidas.
-Reflejos y esquivas: mínimo de 1 segundo por objetivo.
+V14.8.2 — Entrenamiento continuo
+Sube index.html y version.json a main. Conserva un respaldo de tus partidas.
