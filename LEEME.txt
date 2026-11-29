@@ -1,7 +1,6 @@
-V14.6 — Comunidad Pirata
-Subir index.html y version.json a la rama main del repositorio.
-No modificar ni eliminar las partidas locales.
-Reseñas: comprobar en GitHub Settings > General > Features que Issues esté habilitado. Las reseñas requieren una cuenta y el usuario debe confirmar Submit new issue. Son públicas. El botón Copiar permite compartir por chat.
-No se investigó la pérdida de Nika, por decisión del creador.
+V14.7 — Aventura a tu ritmo
+Sube index.html y version.json a la raíz de main. Conserva respaldos. La música se guarda localmente, no en los JSON ni GitHub. El aplazamiento estará disponible para futuras actualizaciones desde V14.7.
 
-Enfermería: el descanso gratis tiene una recarga persistente de 2 minutos reales.
+Esta edición añade 6 estilos, 28 técnicas, equilibrio del daño y Academia de 18 lecciones. Sustituye el ZIP V14.7 anterior.
+
+Academia: índice para repetir las 18 lecciones individualmente o rehacer todo el tutorial.

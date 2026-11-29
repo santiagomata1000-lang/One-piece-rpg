@@ -1,11 +1,410 @@
 {
-  "version": "14.6",
-  "summary": "Comunidad Pirata: frutas excepcionales, guardados, opiniones y equilibrio de enfermería.",
+  "history": [
+    {
+      "version": "1.0",
+      "title": "Aventura original",
+      "notes": [
+        [
+          "Campaña original",
+          "Exploración, ruleta de frutas, entrenamiento de haki, combates, reclutamiento, equipo y objetivos hasta Hachinosu."
+        ]
+      ]
+    },
+    {
+      "version": "2.0",
+      "title": "Civilizaciones y tripulaciones rivales",
+      "notes": [
+        [
+          "Nuevas aventuras",
+          "Inicio en East Blue, cinco ranuras, precios por rareza, civilizaciones, decisiones, reputación y botines progresivos."
+        ]
+      ]
+    },
+    {
+      "version": "3.0",
+      "title": "Combate táctico",
+      "notes": [
+        [
+          "Combate individual",
+          "Vida y energía por integrante, cambios de combatiente, técnicas, recargas y enemigos con habilidades."
+        ],
+        [
+          "Exploración y entrenamiento",
+          "Cuatro etapas, poderes de exploración y preferencias de entrenamiento persistentes."
+        ]
+      ]
+    },
+    {
+      "version": "4.0",
+      "title": "Poder de las frutas",
+      "notes": [
+        [
+          "Catálogo de habilidades",
+          "168 técnicas de combate y 168 habilidades de exploración personalizadas."
+        ]
+      ]
+    },
+    {
+      "version": "5.0",
+      "title": "Diálogos de combate",
+      "notes": [
+        [
+          "Narración por turnos",
+          "Ataques, daño, intangibilidad, esquivas, efectos, cambios y resultados explicados en diálogos."
+        ]
+      ]
+    },
+    {
+      "version": "6.0",
+      "title": "Tu propia leyenda",
+      "notes": [
+        [
+          "Identidad pirata",
+          "Pantalla de creación con nombres de capitán, tripulación y barco, y cinco emblemas."
+        ]
+      ]
+    },
+    {
+      "version": "7.0",
+      "title": "Identidad pirata",
+      "notes": [
+        [
+          "Editor de bandera",
+          "Dibujo propio, colores, goma, deshacer y rehacer; nombres y emblema editables."
+        ]
+      ]
+    },
+    {
+      "version": "8.0",
+      "title": "Poderes desconocidos",
+      "notes": [
+        [
+          "Descubrimiento de frutas",
+          "Las frutas enemigas se revelan al usar sus técnicas; ficha consultable sin gastar turno."
+        ]
+      ]
+    },
+    {
+      "version": "9.0",
+      "title": "Heridas y recompensas",
+      "notes": [
+        [
+          "Vida persistente y enfermería",
+          "Los supervivientes conservan HP y los KO regresan con 20 HP; descanso y tratamiento."
+        ],
+        [
+          "Marina e historial",
+          "Recompensas individuales y registro de batallas legendarias."
+        ]
+      ]
+    },
+    {
+      "version": "10.0",
+      "title": "Mensajes y requisitos",
+      "notes": [
+        [
+          "Entrenamiento explicado",
+          "Motivos específicos de bloqueo, XP, niveles y requisitos de despertar."
+        ]
+      ]
+    },
+    {
+      "version": "11.0",
+      "title": "Despertares",
+      "notes": [
+        [
+          "Despertares personalizados",
+          "168 frutas con técnicas de despertar y exploración, incluido Dominio del Eclipse."
+        ]
+      ]
+    },
+    {
+      "version": "12.0",
+      "title": "Entrenamiento de precisión",
+      "notes": [
+        [
+          "Dificultad progresiva",
+          "Zona verde más pequeña, cursor más rápido, 0 XP por fallo y tres rondas por sesión."
+        ]
+      ]
+    },
+    {
+      "version": "13.0",
+      "title": "Riesgo y recompensa",
+      "notes": [
+        [
+          "Encuentros variables",
+          "De 3 a 11 rivales, botines según riesgo y combates obligatorios para tesoros custodiados."
+        ]
+      ]
+    },
+    {
+      "version": "13.1",
+      "title": "Navegación",
+      "notes": [
+        [
+          "Ver ficha",
+          "El botón de cada integrante desplaza la pantalla hasta su ficha."
+        ]
+      ]
+    },
+    {
+      "version": "13.2",
+      "title": "Entrenamiento individual",
+      "notes": [
+        [
+          "Un integrante por bloque",
+          "Solo el personaje elegido recibe experiencia y sesiones."
+        ]
+      ]
+    },
+    {
+      "version": "13.3",
+      "title": "Reclutamiento progresivo",
+      "notes": [
+        [
+          "Costes crecientes",
+          "El precio de los nuevos integrantes aumenta con el tamaño de la tripulación."
+        ]
+      ]
+    },
+    {
+      "version": "13.4",
+      "title": "Entrenamiento cancelable",
+      "notes": [
+        [
+          "Detener entrenamiento",
+          "Cancela rondas pendientes y conserva la XP y las sesiones perfectas completadas."
+        ]
+      ]
+    },
+    {
+      "version": "14.0",
+      "title": "La gran era de los piratas",
+      "notes": [
+        [
+          "Entrenamiento físico",
+          "Fuerza, velocidad, resistencia y defensa individuales."
+        ],
+        [
+          "Transformaciones y Gears",
+          "Formas Zoan y Gears de Nika con gasto de energía."
+        ],
+        [
+          "Ataques combinados",
+          "Elige un aliado y combina poderes con efectos diferentes."
+        ],
+        [
+          "Haki avanzado",
+          "Visión del futuro, destrucción interna y revestimiento del conquistador."
+        ],
+        [
+          "Persecución de la Marina",
+          "Tu recompensa aumenta la amenaza durante los viajes."
+        ],
+        [
+          "Eventos de navegación",
+          "Tormentas, naufragios, bestias, mercaderes y rivales."
+        ],
+        [
+          "Rumores y periódicos",
+          "Noticias diarias, pistas y descubrimientos."
+        ],
+        [
+          "Road Poneglyphs y Laugh Tale",
+          "Reúne cuatro copias, un arqueólogo y vence a Teach para completar la campaña."
+        ],
+        [
+          "Misiones secundarias",
+          "Encargos regionales con recompensas."
+        ],
+        [
+          "Jefes secretos",
+          "Tres enemigos originales desbloqueables mediante rumores."
+        ],
+        [
+          "Personalización del barco",
+          "Mejoras de casco, velas, enfermería, dojo y cámara del tesoro."
+        ],
+        [
+          "Armas individuales",
+          "Equipa armas distintas, incluido kairoseki."
+        ],
+        [
+          "Profesiones",
+          "Beneficios de médicos, cocineros, navegantes, carpinteros y arqueólogos."
+        ],
+        [
+          "Reclutas con talentos",
+          "Estadísticas iniciales variables y posibilidad rara de una fruta."
+        ],
+        [
+          "Rivales recurrentes",
+          "Enemigos que vuelven más fuertes."
+        ],
+        [
+          "Modo hardcore opcional",
+          "Derrotas más costosas y mayor riesgo de robo; sin muerte permanente."
+        ],
+        [
+          "Robo de frutas",
+          "Recupera las frutas robadas enfrentando a los ladrones."
+        ],
+        [
+          "Centro de actualizaciones",
+          "Aviso de novedades y comprobador de la versión publicada en la web."
+        ]
+      ]
+    },
+    {
+      "version": "14.1",
+      "title": "Actualizaciones obligatorias",
+      "notes": [
+        [
+          "Actualización obligatoria",
+          "Exporta tus partidas o confirma que deseas continuar sin respaldo."
+        ]
+      ]
+    },
+    {
+      "version": "14.2",
+      "title": "Descubrimiento de Logia",
+      "notes": [
+        [
+          "Ranuras independientes",
+          "Se retira la partida predefinida Eclipse Negro: crea tu aventura o importa tu propia partida."
+        ],
+        [
+          "Descubrimiento por intangibilidad",
+          "Un golpe físico sin haki que atraviesa a una Logia revela su elemento y desbloquea su ficha."
+        ]
+      ]
+    },
+    {
+      "version": "14.3",
+      "title": "Academia pirata",
+      "notes": [
+        [
+          "Tutorial interactivo",
+          "11 lecciones con preguntas y práctica de combate, sin alterar la partida."
+        ],
+        [
+          "Ayudas contextuales",
+          "Botones ? junto a opciones avanzadas; tutorial opcional y repetible."
+        ]
+      ]
+    },
+    {
+      "version": "14.4",
+      "title": "Novedades personalizadas",
+      "notes": [
+        [
+          "Historial por versión",
+          "Solo se muestran cambios posteriores a tu versión anterior, incluso si saltas varias actualizaciones."
+        ],
+        [
+          "Historial completo opcional",
+          "Consulta todas las versiones cuando quieras; las copias nuevas indican su versión exacta."
+        ]
+      ]
+    },
+    {
+      "version": "14.5",
+      "title": "Entrenamiento a tu ritmo",
+      "notes": [
+        [
+          "Ayudas y Academia Pirata",
+          "Los botones bloqueados muestran un aviso rojo durante dos segundos con el motivo. El tutorial incluye una lección sobre entrenamiento automático y explica estos avisos."
+        ],
+        [
+          "Entrenamiento automático",
+          "Un integrante por bloque: 30 segundos para 1 sesión, 60 para 5 y 120 para 10. Permite continuar jugando; otorga el 100 % de la XP base manual y se puede cancelar."
+        ],
+        [
+          "Estadísticas físicas",
+          "Cada ficha física muestra el nombre del integrante."
+        ],
+        [
+          "Haki en el mapa",
+          "Se nombran explícitamente los tipos de haki y se corrige la lista de enseñanzas de Rayleigh."
+        ]
+      ]
+    },
+    {
+      "version": "14.6",
+      "title": "Comunidad Pirata",
+      "notes": [
+        [
+          "Comunidad pirata",
+          "Reseñas y sugerencias fuera de la aventura; prepara un Issue público en GitHub o copia el comentario."
+        ],
+        [
+          "Respaldo de partidas",
+          "Fechas de guardado y exportación, nombre de archivo con fecha, recordatorios y confirmación de reemplazo."
+        ],
+        [
+          "Frutas excepcionales",
+          "Nika, Seiryu, Gura Gura, Yami Yami, Ope Ope, Fénix, Soru Soru y Pika Pika reciben técnicas propias, formas y requisitos."
+        ],
+        [
+          "Academia y ayudas",
+          "Tutorial ampliado y explicaciones de técnicas, bloqueos y respaldos."
+        ],
+        [
+          "Equilibrio de enfermería",
+          "Descanso gratuito con recarga de 2 minutos reales por partida; el tratamiento de pago sigue siendo instantáneo."
+        ]
+      ]
+    },
+    {
+      "version": "14.7",
+      "title": "Aventura a tu ritmo",
+      "notes": [
+        [
+          "Actualización discreta",
+          "aviso pequeño, plazo único de cinco minutos, opción de actualizar antes y respaldo obligatorio al finalizar el plazo."
+        ],
+        [
+          "Entrenamiento simultáneo",
+          "dos ranuras gratuitas y cinco ampliaciones progresivas en el astillero; un entrenamiento manual independiente."
+        ],
+        [
+          "Biblioteca musical privada",
+          "importa archivos locales, listas de exploración/combate, controles y volumen; cuatro títulos recomendados sin audio incluido."
+        ],
+        [
+          "Centro de actividad",
+          "campana con entrenamientos terminados y descanso disponible."
+        ],
+        [
+          "Academia y ayudas",
+          "tutorial ampliado y explicaciones de las nuevas funciones."
+        ],
+        [
+          "Estilos de combate",
+          "Seis especializaciones para integrantes sin fruta: 28 técnicas, maestros, dominio independiente y entrenamiento manual o automático."
+        ],
+        [
+          "Equilibrio de combate",
+          "Golpe básico con haki: 18 E y daño moderadamente reducido; técnicas ofensivas de fruta escalan más con el dominio. Haki avanzado y efectos de apoyo conservados."
+        ],
+        [
+          "Índice de Academia",
+          "Repite una lección concreta o rehace el tutorial completo desde el menú; las lecciones completadas se registran localmente sin alterar tu partida."
+        ]
+      ]
+    }
+  ],
+  "version": "14.7",
+  "summary": "Aventura a tu ritmo: entrenamiento simultáneo, música local, actividad, actualizaciones discretas y estilos de combate sin fruta. Academia con índice de lecciones.",
   "notes": [
-    "Comunidad pirata: Reseñas y sugerencias fuera de la aventura; prepara un Issue público en GitHub o copia el comentario.",
-    "Respaldo de partidas: Fechas de guardado y exportación, nombre de archivo con fecha, recordatorios y confirmación de reemplazo.",
-    "Frutas excepcionales: Nika, Seiryu, Gura Gura, Yami Yami, Ope Ope, Fénix, Soru Soru y Pika Pika reciben técnicas propias, formas y requisitos.",
-    "Academia y ayudas: Tutorial ampliado y explicaciones de técnicas, bloqueos y respaldos.",
-    "Equilibrio de enfermería: Descanso gratuito con recarga de 2 minutos reales por partida; el tratamiento de pago sigue siendo instantáneo."
+    "Actualización discreta: aviso pequeño, plazo único de cinco minutos, opción de actualizar antes y respaldo obligatorio al finalizar el plazo.",
+    "Entrenamiento simultáneo: dos ranuras gratuitas y cinco ampliaciones progresivas en el astillero; un entrenamiento manual independiente.",
+    "Biblioteca musical privada: importa archivos locales, listas de exploración/combate, controles y volumen; cuatro títulos recomendados sin audio incluido.",
+    "Centro de actividad: campana con entrenamientos terminados y descanso disponible.",
+    "Academia y ayudas: tutorial ampliado y explicaciones de las nuevas funciones.",
+    "Estilos de combate: Seis especializaciones para integrantes sin fruta: 28 técnicas, maestros, dominio independiente y entrenamiento manual o automático.",
+    "Equilibrio de combate: Golpe básico con haki: 18 E y daño moderadamente reducido; técnicas ofensivas de fruta escalan más con el dominio. Haki avanzado y efectos de apoyo conservados.",
+    "Índice de Academia: Repite una lección concreta o rehace el tutorial completo desde el menú; las lecciones completadas se registran localmente sin alterar tu partida."
   ]
 }
