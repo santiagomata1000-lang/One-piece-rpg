@@ -393,18 +393,36 @@
           "Repite una lección concreta o rehace el tutorial completo desde el menú; las lecciones completadas se registran localmente sin alterar tu partida."
         ]
       ]
+    },
+    {
+      "version": "14.8",
+      "title": "Entrenamiento renovado",
+      "notes": [
+        [
+          "Seis minijuegos",
+          "Tres rondas diferentes al azar por sesión: precisión, memoria, reflejos, esquiva, concentración y resistencia. Dificultad progresiva hasta 500 ms por objetivo y 10 esquivas en nivel 7."
+        ],
+        [
+          "Controles rápidos",
+          "Detección por contacto inicial y tiempo de evento, animaciones sincronizadas y protección contra pulsaciones duplicadas; concentración se evalúa al soltar."
+        ],
+        [
+          "Panel compacto",
+          "Integrante, habilidad, método, sesiones y ambos inicios agrupados; tareas automáticas y progreso debajo."
+        ],
+        [
+          "Academia",
+          "19 lecciones con explicación del nuevo entrenamiento y ayudas actualizadas."
+        ]
+      ]
     }
   ],
-  "version": "14.7",
-  "summary": "Aventura a tu ritmo: entrenamiento simultáneo, música local, actividad, actualizaciones discretas y estilos de combate sin fruta. Academia con índice de lecciones.",
+  "version": "14.8",
+  "summary": "Entrenamiento renovado: seis minijuegos aleatorios, controles táctiles precisos, panel compacto y Academia actualizada.",
   "notes": [
-    "Actualización discreta: aviso pequeño, plazo único de cinco minutos, opción de actualizar antes y respaldo obligatorio al finalizar el plazo.",
-    "Entrenamiento simultáneo: dos ranuras gratuitas y cinco ampliaciones progresivas en el astillero; un entrenamiento manual independiente.",
-    "Biblioteca musical privada: importa archivos locales, listas de exploración/combate, controles y volumen; cuatro títulos recomendados sin audio incluido.",
-    "Centro de actividad: campana con entrenamientos terminados y descanso disponible.",
-    "Academia y ayudas: tutorial ampliado y explicaciones de las nuevas funciones.",
-    "Estilos de combate: Seis especializaciones para integrantes sin fruta: 28 técnicas, maestros, dominio independiente y entrenamiento manual o automático.",
-    "Equilibrio de combate: Golpe básico con haki: 18 E y daño moderadamente reducido; técnicas ofensivas de fruta escalan más con el dominio. Haki avanzado y efectos de apoyo conservados.",
-    "Índice de Academia: Repite una lección concreta o rehace el tutorial completo desde el menú; las lecciones completadas se registran localmente sin alterar tu partida."
+    "Seis minijuegos: Tres rondas diferentes al azar por sesión: precisión, memoria, reflejos, esquiva, concentración y resistencia. Dificultad progresiva hasta 500 ms por objetivo y 10 esquivas en nivel 7.",
+    "Controles rápidos: Detección por contacto inicial y tiempo de evento, animaciones sincronizadas y protección contra pulsaciones duplicadas; concentración se evalúa al soltar.",
+    "Panel compacto: Integrante, habilidad, método, sesiones y ambos inicios agrupados; tareas automáticas y progreso debajo.",
+    "Academia: 19 lecciones con explicación del nuevo entrenamiento y ayudas actualizadas."
   ]
 }
