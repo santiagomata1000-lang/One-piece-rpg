@@ -1,9 +1,11 @@
 {
-  "version": "14.4",
-  "summary": "Novedades personalizadas según la versión anterior.",
+  "version": "14.5",
+  "summary": "Entrenamiento automático al 100 %, fichas físicas, nombres de haki, tutorial y avisos de bloqueo.",
   "notes": [
-    "Historial por versión: Solo se muestran cambios posteriores a tu versión anterior, incluso si saltas varias actualizaciones.",
-    "Historial completo opcional: Consulta todas las versiones cuando quieras; las copias nuevas indican su versión exacta."
+    "Entrenamiento automático: Un integrante por bloque: 30 segundos para 1 sesión, 60 para 5 y 120 para 10. Permite continuar jugando; otorga el 100 % de la XP base manual y se puede cancelar.",
+    "Estadísticas físicas: Cada ficha física muestra el nombre del integrante.",
+    "Haki en el mapa: Se nombran explícitamente los tipos de haki y se corrige la lista de enseñanzas de Rayleigh.",
+    "Ayudas y Academia Pirata: Los botones bloqueados muestran un aviso rojo durante dos segundos con el motivo. El tutorial incluye una lección sobre entrenamiento automático y explica estos avisos."
   ],
   "history": [
     {
@@ -311,6 +313,28 @@
         [
           "Historial completo opcional",
           "Consulta todas las versiones cuando quieras; las copias nuevas indican su versión exacta."
+        ]
+      ]
+    },
+    {
+      "version": "14.5",
+      "title": "Entrenamiento a tu ritmo",
+      "notes": [
+        [
+          "Ayudas y Academia Pirata",
+          "Los botones bloqueados muestran un aviso rojo durante dos segundos con el motivo. El tutorial incluye una lección sobre entrenamiento automático y explica estos avisos."
+        ],
+        [
+          "Entrenamiento automático",
+          "Un integrante por bloque: 30 segundos para 1 sesión, 60 para 5 y 120 para 10. Permite continuar jugando; otorga el 100 % de la XP base manual y se puede cancelar."
+        ],
+        [
+          "Estadísticas físicas",
+          "Cada ficha física muestra el nombre del integrante."
+        ],
+        [
+          "Haki en el mapa",
+          "Se nombran explícitamente los tipos de haki y se corrige la lista de enseñanzas de Rayleigh."
         ]
       ]
     }
