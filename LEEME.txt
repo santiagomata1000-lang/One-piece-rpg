@@ -1,3 +1,3 @@
-V14.8 — Entrenamiento renovado
-Extrae el ZIP. Sube index.html y version.json a la rama main de tu repositorio GitHub Pages, reemplazando los anteriores. Conserva los respaldos JSON de tus partidas. No subas este ZIP como único archivo.
-Pruebas realizadas en Chromium con almacenamiento simulado. No se ha publicado ni comprobado en un teléfono físico.
+V14.8.1 — Ajustes de entrenamiento
+Sube index.html y version.json a la rama main, reemplazando los anteriores. Conserva un respaldo de tus partidas.
+Reflejos y esquivas: mínimo de 1 segundo por objetivo.

@@ -415,14 +415,31 @@
           "19 lecciones con explicación del nuevo entrenamiento y ayudas actualizadas."
         ]
       ]
+    },
+    {
+      "version": "14.8.1",
+      "title": "Ajustes de entrenamiento",
+      "notes": [
+        [
+          "Ritmo de entrenamiento",
+          "Tres rondas del mismo minijuego por sesión; la siguiente sesión cambia al azar sin repetir el anterior, incluso al iniciar otro bloque tras completar una sesión."
+        ],
+        [
+          "Transición entre sesiones",
+          "Aviso de un segundo con el nombre del próximo minijuego; puedes detener el entrenamiento sin perder XP."
+        ],
+        [
+          "Memoria y Academia",
+          "Más tiempo para memorizar las flechas (1,6 a 3,7 segundos) y respuesta sin límite de tiempo; tutorial y ayudas actualizados. Se mantienen XP y entrenamiento automático. Reflejos y esquivas ahora tienen un mínimo de 1.000 ms de reacción por objetivo (antes 500 ms)."
+        ]
+      ]
     }
   ],
-  "version": "14.8",
-  "summary": "Entrenamiento renovado: seis minijuegos aleatorios, controles táctiles precisos, panel compacto y Academia actualizada.",
+  "version": "14.8.1",
+  "summary": "Tres rondas del mismo minijuego por sesión, transición entre desafíos y memoria ajustada. Reflejos y esquivas: mínimo de un segundo por objetivo.",
   "notes": [
-    "Seis minijuegos: Tres rondas diferentes al azar por sesión: precisión, memoria, reflejos, esquiva, concentración y resistencia. Dificultad progresiva hasta 500 ms por objetivo y 10 esquivas en nivel 7.",
-    "Controles rápidos: Detección por contacto inicial y tiempo de evento, animaciones sincronizadas y protección contra pulsaciones duplicadas; concentración se evalúa al soltar.",
-    "Panel compacto: Integrante, habilidad, método, sesiones y ambos inicios agrupados; tareas automáticas y progreso debajo.",
-    "Academia: 19 lecciones con explicación del nuevo entrenamiento y ayudas actualizadas."
+    "Ritmo de entrenamiento: Tres rondas del mismo minijuego por sesión; la siguiente sesión cambia al azar sin repetir el anterior, incluso al iniciar otro bloque tras completar una sesión.",
+    "Transición entre sesiones: Aviso de un segundo con el nombre del próximo minijuego; puedes detener el entrenamiento sin perder XP.",
+    "Memoria y Academia: Más tiempo para memorizar las flechas (1,6 a 3,7 segundos) y respuesta sin límite de tiempo; tutorial y ayudas actualizados. Se mantienen XP y entrenamiento automático. Reflejos y esquivas ahora tienen un mínimo de 1.000 ms de reacción por objetivo (antes 500 ms)."
   ]
 }
