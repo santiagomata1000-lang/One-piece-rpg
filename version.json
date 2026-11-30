@@ -495,14 +495,36 @@
           "Confirmación verde al iniciar correctamente; el aviso rojo por integrante ocupado solo aparece al intentar iniciar otro bloque para ese integrante."
         ]
       ]
+    },
+    {
+      "version": "15.2",
+      "title": "Camino al multijugador",
+      "notes": [
+        [
+          "Velocidad rival",
+          "Los enemigos tienen velocidad individual según región, nivel y especialidad. La esquiva compara velocidad y observación de ambos."
+        ],
+        [
+          "Combate",
+          "Porcentajes de esquiva natural de ambos combatientes y velocidad visible; se conserva el contraataque."
+        ],
+        [
+          "Objetivo comunitario",
+          "Meta de 15 jugadores simultáneos para una futura actualización multijugador, sin versión anunciada. Medición pendiente de conectar."
+        ],
+        [
+          "Academia y ayudas",
+          "25 lecciones y ayuda sobre velocidad y esquiva."
+        ]
+      ]
     }
   ],
-  "version": "15.1",
-  "summary": "Voluntad renovada: genética del conquistador al 5 % y segunda oportunidad para intentos antiguos fallidos. Corrección de avisos de entrenamiento automático.",
+  "version": "15.2",
+  "summary": "Camino al multijugador: velocidad individual de rivales, probabilidades de esquiva y objetivo comunitario de 15 jugadores (medición pendiente).",
   "notes": [
-    "Genética del conquistador: La probabilidad de revelar el don aumenta de 1 % a 5 %.",
-    "Segunda oportunidad: Los integrantes que fallaron antes de V15.1 pueden revelar su voluntad una vez más. Quienes ya poseen el don conservan sus avances.",
-    "Academia y ayudas: Se explica la nueva probabilidad y la oportunidad única; se conservan las 23 lecciones.",
-    "Entrenamiento automático: Confirmación verde al iniciar correctamente; el aviso rojo por integrante ocupado solo aparece al intentar iniciar otro bloque para ese integrante."
+    "Velocidad rival: Los enemigos tienen velocidad individual según región, nivel y especialidad. La esquiva compara velocidad y observación de ambos.",
+    "Combate: Porcentajes de esquiva natural de ambos combatientes y velocidad visible; se conserva el contraataque.",
+    "Objetivo comunitario: Meta de 15 jugadores simultáneos para una futura actualización multijugador, sin versión anunciada. Medición pendiente de conectar.",
+    "Academia y ayudas: 25 lecciones y ayuda sobre velocidad y esquiva."
   ]
 }

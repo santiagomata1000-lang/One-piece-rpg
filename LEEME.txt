@@ -1,11 +1,5 @@
-ONE PIECE RPG — V15.1: VOLUNTAD RENOVADA
+ONE PIECE RPG · V15.2 — Camino al multijugador
 
-Publicación: extraer el ZIP y subir index.html y version.json a la raíz de main. No subir partidas JSON. Conservar una copia de seguridad.
+Extrae este ZIP. Sube index.html y version.json a la raíz de la rama main de tu repositorio GitHub Pages, reemplazando los anteriores. Conserva el mismo enlace de juego.
 
-Cambios: probabilidad del haki del conquistador de 1 % a 5 %. Los integrantes con tirada fallida anterior reciben una segunda oportunidad; los que ya tienen el don conservan su XP y haki avanzado. La marca por integrante impide reiniciar la tirada en guardados nuevos, aunque volver a importar una copia antigua restaura el estado anterior, como en cualquier guardado local. Se actualizaron la Academia y las ayudas y el encabezado de versión.
-
-Pruebas de esta revisión: sintaxis JavaScript, Chromium con vista móvil y almacenamiento simulado; migración de V14.4 con estados de genética de prueba, límite de 5 %, fallo definitivo y migración repetida, conservación de conquistador y XP, nueva partida, 23 lecciones, navegación, historial diferencial, descarga e importación de JSON, enfermería, inicio/cancelación de expedición, dos entrenamientos automáticos y un turno de combate con diálogos, presencia de seis rutas y 45 técnicas. Sin errores de JavaScript observados.
-
-No se repitió la campaña completa ni todos los escenarios de habilidades, música o actualización remota. No se publicó en GitHub desde aquí.
-
-Revisión final V15.1: confirmación verde de inicio automático, sin aviso pasivo rojo ni indicador amarillo; intento repetido conserva aviso rojo.
+Exporta un respaldo antes de actualizar. El guardado oficial conserva sus claves y esquema. No se incluye el panel de administrador ni simulación de jugadores. El objetivo de 15 jugadores está visible, pero la medición real necesita conectar un servicio externo. No se promete ninguna versión o fecha para el multijugador.
