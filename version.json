@@ -539,14 +539,31 @@
           "27 lecciones: energía, retratos con recorte manual y jefes; ayudas actualizadas."
         ]
       ]
+    },
+    {
+      "version": "15.4",
+      "title": "Hazañas piratas",
+      "notes": [
+        [
+          "Hazañas individuales",
+          "Reparto por acciones sin límite, asistencias y KO; sin mérito para quienes no participaron. Victoria en solitario contra 3 o más rivales: bonificación por región y tamaño del grupo (11 en Territorios Yonkō: +3.300.000 B extra)."
+        ],
+        [
+          "Jefes y maestrías",
+          "Comandantes +250.000 B, jefes de campaña +500.000 B y primera maestría final de cada estilo +1.000.000 B para el integrante. Son recompensas de la Marina, no dinero."
+        ],
+        [
+          "Historial y compatibilidad",
+          "Desglose individual y bonificación visible en Historial. Al actualizar se reconocen una vez las antiguas victorias individuales y maestrías finales con registros completos e inequívocos; se conservan los repartos originales. Academia: 28 lecciones."
+        ]
+      ]
     }
   ],
-  "version": "15.3",
-  "summary": "Energía y leyendas: capacidad de energía entrenable, jefes más resistentes y carteles personalizados con recorte manual.",
+  "version": "15.4",
+  "summary": "Hazañas piratas: mérito individual, victorias en solitario y recompensas de jefes y maestrías.",
   "notes": [
-    "Capacidad de energía: Nueva estadística individual entrenable manual o automáticamente: cada nivel suma 20 E, hasta 240 E. Los Gears conservan su consumo.",
-    "Jefes: Jefes de campaña +40 % HP, comandantes y duelos finales de maestros +25 %, guardián Gyojin +20 %. Sin modificar daño ni recompensas.",
-    "Carteles personalizados: Importa fotos individuales, recorta con movimiento, zoom y giro, confirma con vista previa o restaura el cartel original en Recompensas de la Marina.",
-    "Academia: 27 lecciones: energía, retratos con recorte manual y jefes; ayudas actualizadas."
+    "Hazañas individuales: Reparto por acciones sin límite, asistencias y KO; sin mérito para quienes no participaron. Victoria en solitario contra 3 o más rivales: bonificación por región y tamaño del grupo (11 en Territorios Yonkō: +3.300.000 B extra).",
+    "Jefes y maestrías: Comandantes +250.000 B, jefes de campaña +500.000 B y primera maestría final de cada estilo +1.000.000 B para el integrante. Son recompensas de la Marina, no dinero.",
+    "Historial y compatibilidad: Desglose individual y bonificación visible en Historial. Al actualizar se reconocen una vez las antiguas victorias individuales y maestrías finales con registros completos e inequívocos; se conservan los repartos originales. Academia: 28 lecciones."
   ]
 }
