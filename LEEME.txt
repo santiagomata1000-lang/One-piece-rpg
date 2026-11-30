@@ -1,5 +1,4 @@
-ONE PIECE RPG · V15.2 — Camino al multijugador
-
-Extrae este ZIP. Sube index.html y version.json a la raíz de la rama main de tu repositorio GitHub Pages, reemplazando los anteriores. Conserva el mismo enlace de juego.
-
-Exporta un respaldo antes de actualizar. El guardado oficial conserva sus claves y esquema. No se incluye el panel de administrador ni simulación de jugadores. El objetivo de 15 jugadores está visible, pero la medición real necesita conectar un servicio externo. No se promete ninguna versión o fecha para el multijugador.
+V15.3 — Energía y leyendas
+Extrae y sube index.html y version.json a la raíz del repositorio, reemplazando los anteriores.
+Antes de actualizar exporta una copia de tu partida.
+Versión pública sin administrador. Medición comunitaria pendiente de conexión.

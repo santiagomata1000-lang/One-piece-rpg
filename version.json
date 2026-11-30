@@ -517,14 +517,36 @@
           "25 lecciones y ayuda sobre velocidad y esquiva."
         ]
       ]
+    },
+    {
+      "version": "15.3",
+      "title": "Energía y leyendas",
+      "notes": [
+        [
+          "Capacidad de energía",
+          "Nueva estadística individual entrenable manual o automáticamente: cada nivel suma 20 E, hasta 240 E. Los Gears conservan su consumo."
+        ],
+        [
+          "Jefes",
+          "Jefes de campaña +40 % HP, comandantes y duelos finales de maestros +25 %, guardián Gyojin +20 %. Sin modificar daño ni recompensas."
+        ],
+        [
+          "Carteles personalizados",
+          "Importa fotos individuales, recorta con movimiento, zoom y giro, confirma con vista previa o restaura el cartel original en Recompensas de la Marina."
+        ],
+        [
+          "Academia",
+          "27 lecciones: energía, retratos con recorte manual y jefes; ayudas actualizadas."
+        ]
+      ]
     }
   ],
-  "version": "15.2",
-  "summary": "Camino al multijugador: velocidad individual de rivales, probabilidades de esquiva y objetivo comunitario de 15 jugadores (medición pendiente).",
+  "version": "15.3",
+  "summary": "Energía y leyendas: capacidad de energía entrenable, jefes más resistentes y carteles personalizados con recorte manual.",
   "notes": [
-    "Velocidad rival: Los enemigos tienen velocidad individual según región, nivel y especialidad. La esquiva compara velocidad y observación de ambos.",
-    "Combate: Porcentajes de esquiva natural de ambos combatientes y velocidad visible; se conserva el contraataque.",
-    "Objetivo comunitario: Meta de 15 jugadores simultáneos para una futura actualización multijugador, sin versión anunciada. Medición pendiente de conectar.",
-    "Academia y ayudas: 25 lecciones y ayuda sobre velocidad y esquiva."
+    "Capacidad de energía: Nueva estadística individual entrenable manual o automáticamente: cada nivel suma 20 E, hasta 240 E. Los Gears conservan su consumo.",
+    "Jefes: Jefes de campaña +40 % HP, comandantes y duelos finales de maestros +25 %, guardián Gyojin +20 %. Sin modificar daño ni recompensas.",
+    "Carteles personalizados: Importa fotos individuales, recorta con movimiento, zoom y giro, confirma con vista previa o restaura el cartel original en Recompensas de la Marina.",
+    "Academia: 27 lecciones: energía, retratos con recorte manual y jefes; ayudas actualizadas."
   ]
 }
